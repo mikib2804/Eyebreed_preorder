@@ -1,142 +1,60 @@
-# EYEBREED — E-Commerce & Pre-Order Platform
+# EYEBREED — Pre-Order Access
 
-<p align="center">
-  **A modern e-commerce experience built for the Eyebreed fashion brand.**
-  <br />
-  A full-stack shopping platform featuring product management, pre-orders, secure checkout, and a dedicated administration system.
-</p>
+\<p align="center">   \*\*A dedicated email authentication experience for the Eyebreed pre-order platform.\*\*   \<br />   A lightweight, focused project designed to provide customers with email-based access to the pre-order experience. \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-Framework-black?style=for-the-badge&logo=next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript" />
-  <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=for-the-badge&logo=prisma" />
-  <img src="https://img.shields.io/badge/Stripe-Payments-635BFF?style=for-the-badge&logo=stripe" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Eyebreed-76513F?style=for-the-badge](https://img.shields.io/badge/Project-Eyebreed-76513F?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Feature-Email%20Authentication-blue?style=for-the-badge](https://img.shields.io/badge/Feature-Email%20Authentication-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Platform-Pre--Order-black?style=for-the-badge](https://img.shields.io/badge/Platform-Pre--Order-black?style=for-the-badge)" /> \</p>
 
 ---
 
 ## 📖 Overview
 
-**Eyebreed** is a full-stack e-commerce platform developed for a fashion brand, designed to provide a premium online shopping experience while giving administrators complete control over the store.
+**Eyebreed Pre-Order** is a standalone project developed as part of the Eyebreed ecosystem.
 
-The platform combines a customer-facing storefront with a dedicated management dashboard, supporting product catalogs, promotional campaigns, pre-order workflows, order management, and payment processing.
+The project focuses on email-based customer authentication, providing an access point for customers entering the pre-order experience.
 
-Built with a focus on scalability, maintainability, and user experience, the application brings the essential operations of an online fashion business into one centralized system.
+Rather than containing the complete Eyebreed e-commerce application, this repository is dedicated to its specific pre-order access functionality.
 
-## ✨ Key Features
+## ✨ Core Functionality
 
-### 🛍️ E-Commerce Experience
-- Modern and responsive storefront.
-- Dynamic product catalog and product management.
-- Product images and detailed product information.
-- Shopping cart and checkout experience.
-- Customer registration and authentication.
-- Customer profiles and order history.
+### 📧 Email Authentication
 
-### 📦 Pre-Order System
-- Dedicated pre-order shopping experience.
-- Pre-order availability notifications.
-- Estimated delivery information.
-- Dedicated pre-order management for administrators.
-- Clear communication of pre-order policies.
+- Email-based customer login.
+- Dedicated authentication experience for pre-order access.
+- Customer access through email.
+- Focused and minimal authentication interface.
 
-### 💳 Payment Integration
-- Stripe checkout integration.
-- Payment success and failure handling.
-- Checkout configuration for testing and production.
-- Order processing and payment status management.
+## 🎯 Project Scope
 
-### 🎯 Promotions & Discounts
-- Configurable discount campaigns.
-- Multi-item promotional offers.
-- Second-item discount functionality.
-- Free-shipping promotional rules.
-- Centralized discount management.
+This repository contains the pre-order authentication functionality only.
 
-### ⚙️ Administration Dashboard
-- Create, edit, and manage products.
-- Upload and manage product images.
-- Manage customer orders.
-- Track shipped and unshipped orders.
-- Dedicated pre-order management.
-- Configure shipping prices and promotional rules.
-- Manage customer contact messages.
-- Maintenance mode and website availability controls.
+It is maintained separately from the main Eyebreed e-commerce application.
 
-### 👤 Customer Management
-- User authentication and persistent sessions.
-- Customer profiles.
-- Personal order history.
-- Marketing opt-in preferences.
-- Automated transactional email notifications.
+**Not included in this repository:**
 
-### 📧 Communication & Integrations
-- Email notifications through SMTP / email services.
-- Registration and order confirmation emails.
-- Payment failure notifications.
-- Promotional announcements for subscribed customers.
-- WhatsApp customer communication integration.
-- Instagram Graph API integration.
+- Main e-commerce storefront.
+- Product catalog and product management.
+- Shopping cart and checkout.
+- Payment processing.
+- Administration dashboard.
+- Main application order management.
 
-## 🏗️ Architecture
+## 🏗️ Project Architecture
 
-The application follows a full-stack architecture built around Next.js, with database access managed through Prisma.
+The project is designed as an independent component within the broader Eyebreed ecosystem.
 
 ```mermaid
 flowchart TD
-    A[Customer] --> B[Next.js Storefront]
-    B --> C[Application Server]
-    C --> D[Prisma ORM]
-    D --> E[(Database)]
-
-    C --> F[Stripe API]
-    C --> G[Email Service]
-    C --> H[Instagram Graph API]
-    C --> I[WhatsApp Integration]
-
-    J[Administrator] --> K[Admin Dashboard]
-    K --> C
-    C --> E
+    A[Customer] --> B[Pre-Order Access]
+    B --> C[Email Authentication]
+    C --> D[Authentication]
+    D --> E[Pre-Order Experience]
 ```
-
-## 🧰 Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Next.js | Full-stack web framework |
-| React | User interface |
-| TypeScript | Type-safe development |
-| Prisma | Database ORM |
-| Stripe | Payment processing |
-| Instagram Graph API | Social media integration |
-| SMTP / Resend | Email notifications |
-| WhatsApp API Links | Customer communication |
-
-## 🎨 Design & User Experience
-
-The platform uses a premium visual identity inspired by the Eyebreed brand.
-
-Design principles include:
-
-- Luxury-inspired brown and neutral color palette.
-- Responsive layouts for desktop and mobile.
-- Clean typography and consistent spacing.
-- Interactive product experiences.
-- Smooth transitions and loading states.
-- Accessible interface elements.
-- Consistent design language across storefront and administration.
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure you have installed:
-
-- Node.js
-- npm
-- Git
-- A configured database supported by the Prisma schema
-- Stripe account for payment integration
+Refer to the project's configuration files for the required runtime and dependencies.
 
 ### 1. Clone the repository
 
@@ -148,115 +66,41 @@ cd Eyebreed_preorder
 
 ### 2. Install dependencies
 
-```bash
-npm install
-```
+Use the package manager and installation instructions defined by the project.
 
 ### 3. Configure environment variables
 
-Create a `.env` file in the project root.
+Configure the email authentication credentials and any required application settings.
 
-Example configuration:
+Never commit private credentials, API keys, or secrets to the repository.
 
-```env
-DATABASE_URL="your_database_connection_string"
+### 4. Run the application
 
-STRIPE_SECRET_KEY="your_stripe_secret_key"
-STRIPE_PUBLISHABLE_KEY="your_stripe_publishable_key"
-STRIPE_WEBHOOK_SECRET="your_webhook_secret"
-STRIPE_CHECKOUT_ENABLED=false
+Follow the startup scripts defined in the project's configuration.
 
-INSTAGRAM_USER_ID="your_instagram_user_id"
-INSTAGRAM_ACCESS_TOKEN="your_instagram_access_token"
-INSTAGRAM_GRAPH_API_VERSION="v24.0"
+## 🎨 Design Philosophy
 
-RESEND_API_KEY="your_resend_api_key"
-```
+The project follows the Eyebreed visual identity:
 
-Additional environment variables may be required depending on the enabled integrations.
-
-**Important:** Never commit real API keys, passwords, database credentials, or other secrets to GitHub.
-
-### 4. Configure the database
-
-Generate the Prisma client:
-
-```bash
-npx prisma generate
-```
-
-Apply database migrations:
-
-```bash
-npx prisma migrate deploy
-```
-
-For local development, use:
-
-```bash
-npx prisma migrate dev
-```
-
-### 5. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the application:
-
-```text
-http://localhost:3000
-```
-
-### 6. Build for production
-
-```bash
-npm run build
-```
-
-Start the production server:
-
-```bash
-npm run start
-```
-
-## 🌐 Deployment
-
-The project is designed to support production deployment with a dedicated application domain.
-
-Production deployment considerations include:
-
-- Environment-specific configuration.
-- Database connectivity and migrations.
-- Secure Stripe production credentials.
-- HTTPS and domain configuration.
-- Persistent application data.
-- Server-side payment verification.
-- Secure management of application secrets.
-
-## 🔐 Security Considerations
-
-- Keep sensitive environment variables server-side.
-- Validate payment events through Stripe webhooks.
-- Enforce authorization for administrative operations.
-- Validate customer input on the server.
-- Protect customer and order information.
-- Never expose private API credentials in client-side code.
+- Premium and minimal design.
+- Luxury-inspired brown and neutral color palette.
+- Clean and intuitive authentication experience.
+- Responsive user interface.
+- Consistent visual identity with the Eyebreed brand.
 
 ## 👨‍💻 Developer
 
 **Michael Banker**
 
-Full-Stack Engineer | React, Next.js, Node.js & TypeScript
+Full-Stack Engineer
 
 - GitHub: [@mikib2804](https://github.com/mikib2804)
-- Project: [Eyebreed Official](https://eyebreedofficial.com/)
+- Main Brand: [Eyebreed Official](https://eyebreedofficial.com/)
 
 ---
 
-<p align="center">
-  **EYEBREED**
-  <br />
-  Built with passion, technology, and attention to detail.
-</p>
+\<p align="center">
+&#x20; \*\*EYEBREED\*\*
+&#x20; \<br />
+&#x20; A focused authentication experience within the Eyebreed ecosystem.
+\</p>
